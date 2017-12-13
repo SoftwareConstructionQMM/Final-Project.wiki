@@ -1,4 +1,4 @@
-                                          ###  **Minutes of Meetings**
+                                             **Minutes of Meetings**
 
 Meeting #1:
     Date :  Wednesday 12/12/2017
