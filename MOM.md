@@ -1,6 +1,7 @@
                                              **Minutes of Meetings**
 
 Meeting #1:
+
     Date :  Wednesday 12/12/2017
    Time : 9:00 PM  - 9:50 PM
 
