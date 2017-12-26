@@ -27,6 +27,28 @@ Upcoming Tasks :
 
 Next meeting : Thursday 13//2017  9:00 PM 
           
-     
+----------------------------------------------------
+----------------------------------------------------
+Meeting #3:
+
+Date : tusday 26/12/2017 Time : 9:00 PM - 11:00 PM
+
+Attendance: Muhammad Anan , Qays Shreda ,  Mohammad odeh
+
+Activities :
+
+*.We discussed Task that we have to give .
+
+*.We but a plane to work , divided the content into parts and each one of us will get some part.
+
+*.We discussed many topic : UML diagram and how to do it , state machine (fininte state machine) , test cases and provide initial tests cases 
+
+Upcoming Tasks :
+
+Each of us will start work one each part 
+
+Make a search more about tasks and each part of it .
+
+
 
 
