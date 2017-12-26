@@ -1,9 +1,13 @@
 1 Introduction 
  1.1 Purpose
  1.2 Scope
+
 2-Glossary
+
 3-Use Cases
+
  3.1 Use Case Diagrams
+
 4-Design Overview (UML)
 
 5-Dynamic Modal
