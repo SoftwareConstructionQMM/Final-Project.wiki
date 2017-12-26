@@ -17,7 +17,7 @@
   5.1 Sequence Diagrams
   5.2 State Diagrams
 
-6.Test Cases**(mohammad Anan)**
+6.Test Cases **(Mohammad Anan)**
 
 
 
