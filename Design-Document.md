@@ -1,1 +1,1 @@
-[Google Drive Linl](https://docs.google.com/document/d/1b14C2xj50VC6Sr0csiaQ9p8EF8xcsDxFB9wGe1JSHL4/edit?usp=sharing)
+[Design Document: Google Drive Link](https://docs.google.com/document/d/1b14C2xj50VC6Sr0csiaQ9p8EF8xcsDxFB9wGe1JSHL4/edit?usp=sharing)
