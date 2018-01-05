@@ -49,6 +49,27 @@ Each of us will start work one each part
 
 Make a search more about tasks and each part of it .
 
+----------------------------------------------------
+----------------------------------------------------
+Meeting #4:
+
+Date : Friday 05/01/2018 Time : 8:00 PM - 9:30 PM
+
+Attendance: Muhammad Anan , Qays Shreda ,  Mohammad odeh
+
+Activities :
+
+*.We discussed Task that we have to give .
+
+*.We but a plane to work ,divided the classes between us.
+
+*We discuses the work flow and how will handle the solution. 
+
+Upcoming Tasks : 
+
+Each of us will start to build class and we will upload the solution on our GitHub's account 
+
+
 
 
 
