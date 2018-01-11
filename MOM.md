@@ -74,7 +74,7 @@ Each of us will start to build class and we will upload the solution on our GitH
 
 Meeting #5:
 
-Date : Friday 07/01/2018 Time : 8:30 PM - 10:00 PM
+Date : Sunday 07/01/2018 Time : 8:30 PM - 10:00 PM
 
 Attendance: Muhammad Anan , Qays Shreda , Mohammad odeh
 
@@ -86,6 +86,7 @@ Activities :
 
 *We discuses the problems that we faced during writing codes 
 * we wrote some expected test cases and how is the scenario 
+* We use bugzilla to open bugs there and we added some bugs 
 
 Upcoming Tasks :
 
@@ -93,4 +94,21 @@ During the days we should complete subclass code and testing it if it is working
 
 ----------------------------------------------------
 ----------------------------------------------------
+Meeting #5:
+
+Date : Thursday 12/01/2018 Time : 6:00 PM - 01:00 AM
+
+Attendance: Muhammad Anan , Qays Shreda , Mohammad odeh
+
+Activities :
+
+*We did task 2 and create document for this 
+*We collect all of our work and make some modification. 
+* We use Bugzilla and added some bugs .
+* we get screenshot for all of our work . 
+
+Upcoming Tasks :
+We need to finalize the code and complete test cases and check everything is work  
+
+
 
