@@ -94,7 +94,7 @@ During the days we should complete subclass code and testing it if it is working
 
 ----------------------------------------------------
 ----------------------------------------------------
-Meeting #5:
+Meeting #6:
 
 Date : Thursday 12/01/2018 Time : 6:00 PM - 01:00 AM
 
@@ -111,7 +111,7 @@ Upcoming Tasks :
 We need to finalize the code and complete test cases and check everything is work 
 
 
-Meeting #5:
+Meeting #7:
 
 Date : Friday 18/01/2018 Time : 8:00 PM - 12:30 PM
 
